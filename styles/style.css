@@ -26,7 +26,14 @@
 
 .header__logo {
   display: block;
-  width: 148px;
+  width: 134px;
+  height: 105px;
+}
+
+.header__logo-image {
+  display: block;
+  height: 100%;
+  object-fit: contain;
 }
 
 .address {
@@ -45,6 +52,8 @@
 
 .header__address {
   justify-self: end;
+  width: 240px;
+  padding-right: 25px;
 }
 
 .cover {
@@ -115,6 +124,7 @@
   color: #fff;
   background-color: transparent;
   font-size: 22px;
+  line-height: 25px;
   text-transform: uppercase;
   cursor: pointer;
 }
